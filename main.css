@@ -1,0 +1,576 @@
+.desktop {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  height: 1070px;
+  position: relative;
+}
+.container{
+margin: 0 auto;
+max-width: 1440px;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: -69px;
+  left: -7px;
+  width: 1447px;
+  height: 1139px;
+  background: linear-gradient(
+    143deg,
+    rgba(20, 164, 238, 1) 0%,
+    rgba(18, 107, 168, 1) 20%,
+    rgba(12, 58, 107, 1) 66%,
+    rgba(8, 31, 73, 1) 100%
+  );
+}
+
+.desktop .div {
+  position: absolute;
+  top: 107px;
+  left: 485px;
+  width: 14px;
+  height: 14px;
+  background-color: #a8e90f69;
+  transform: rotate(-45deg);
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 276px;
+  left: 103px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 84px;
+  letter-spacing: 1.26px;
+  line-height: 108.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 63px;
+  left: 103px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0.48px;
+  line-height: 41.3px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 374px;
+  left: 107px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 84px;
+  letter-spacing: 1.26px;
+  line-height: 108.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 470px;
+  left: 107px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 84px;
+  letter-spacing: 1.26px;
+  line-height: 108.4px;
+  white-space: nowrap;
+}
+
+.desktop .flexcontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: absolute;
+  width: 375px;
+  height: 94px;
+  top: 605px;
+  left: 107px;
+}
+
+.desktop .text {
+  position: relative;
+  align-self: stretch;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 25.2px;
+}
+
+.desktop .span {
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 25.2px;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 76px;
+  left: 464px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color:white;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 22.7px;
+  white-space: nowrap;
+}
+.desktop .text-wrapper-5:hover{
+color: #a8e910;
+}
+
+.desktop .frame {
+  top: 66px;
+  left: 552px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+}
+
+.desktop .text-wrapper-6 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 22.7px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6:hover{
+    color: #a8e910;
+}
+
+.desktop .div-wrapper {
+  top: 67px;
+  left: 678px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+}
+
+.desktop .frame-2 {
+  top: 67px;
+  left: 812px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+}
+
+.desktop .frame-3 {
+  top: 71px;
+  left: 1127px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+}
+
+.desktop .text-wrapper-7 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #ffffffa8;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 15.1px;
+  white-space: nowrap;
+}
+
+.desktop .vector {
+  position: absolute;
+  width: 6.39%;
+  height: 2.99%;
+  top: 6.17%;
+  left: 13.19%;
+}
+
+.desktop .buy {
+  position: absolute;
+  top: 68px;
+  left: 1311px;
+  width: 38px;
+  height: 38px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 61px;
+  left: 1088px;
+  width: 191px;
+  height: 54px;
+  border-radius: 13px;
+  border: 1px solid;
+  border-color: #ffffff;
+}
+
+.desktop .akar-icons-search {
+  position: absolute;
+  top: 79px;
+  left: 1105px;
+  width: 19px;
+  height: 19px;
+}
+
+.desktop .frame-4 {
+  display: flex;
+  width: 203px;
+  height: 66px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+  top: calc(50.00% + 234px);
+  left: calc(50.00% - 617px);
+  border-radius: 16px;
+  background: linear-gradient(
+    94deg,
+    rgba(168, 233, 16, 1) 0%,
+    rgba(28, 114, 39, 1) 100%
+  );
+}
+
+.desktop .text-wrapper-8 {
+  position: relative;
+  width: 132px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.7px;
+}
+
+.desktop .group {
+  position: absolute;
+  top: 357px;
+  left: 605px;
+  width: 487px;
+  height: 168px;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 483px;
+  height: 168px;
+  border-radius: 25px;
+  background: linear-gradient(
+    318deg,
+    rgba(54, 136, 34, 1) 0%,
+    rgba(168, 233, 16, 1) 100%
+  );
+}
+
+.desktop .nike-phantom-GT {
+  position: absolute;
+  top: 37px;
+  left: 31px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 30.2px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-9 {
+  font-weight: 700;
+}
+
+.desktop .text-wrapper-10 {
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 30.2px;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 84px;
+  left: 35px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 45.4px;
+  white-space: nowrap;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  top: 963px;
+  left: 103px;
+  width: 248px;
+  height: 50px;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 246px;
+  height: 50px;
+  border-radius: 15px 0px 0px 0px;
+  background: linear-gradient(
+    109deg,
+    rgba(16, 90, 146, 0.27) 0%,
+    rgba(12, 59, 107, 0.69) 21%,
+    rgba(10, 48, 94, 1) 49%,
+    rgba(8, 31, 73, 1) 100%
+  );
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 22.7px;
+  white-space: nowrap;
+}
+
+.desktop .group-3 {
+  position: absolute;
+  top: 12px;
+  left: 91px;
+  width: 150px;
+  height: 28px;
+}
+
+.desktop .ellipse {
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 27px;
+  height: 27px;
+  background-color: #ffffff;
+  border-radius: 13.5px;
+}
+
+.desktop .ellipse-2 {
+  top: 0;
+  left: 39px;
+  position: absolute;
+  width: 27px;
+  height: 27px;
+  background-color: #ffffff;
+  border-radius: 13.5px;
+}
+
+.desktop .ellipse-3 {
+  top: 0;
+  left: 78px;
+  position: absolute;
+  width: 27px;
+  height: 27px;
+  background-color: #ffffff;
+  border-radius: 13.5px;
+}
+
+.desktop .ellipse-4 {
+  top: 1px;
+  left: 117px;
+  position: absolute;
+  width: 27px;
+  height: 27px;
+  background-color: #ffffff;
+  border-radius: 13.5px;
+}
+
+.desktop .icon {
+  position: absolute;
+  width: calc(100% - 129px);
+  top: calc(50.00% - 8px);
+  left: 42px;
+  font-family: "Font Awesome 5 Brands-Regular", Helvetica;
+  font-weight: 400;
+  color: #0b3a6b;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .icon-2 {
+  width: calc(100% - 139px);
+  left: 86px;
+  white-space: nowrap;
+  position: absolute;
+  top: calc(50.00% - 8px);
+  font-family: "Font Awesome 5 Brands-Regular", Helvetica;
+  font-weight: 400;
+  color: #0a2f5d;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .icon-3 {
+  width: calc(100% - 129px);
+  left: 3px;
+  position: absolute;
+  top: calc(50.00% - 8px);
+  font-family: "Font Awesome 5 Brands-Regular", Helvetica;
+  font-weight: 400;
+  color: #0a2f5d;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .akar-icons-youtube {
+  position: absolute;
+  top: 8px;
+  left: 124px;
+  width: 13px;
+  height: 13px;
+}
+
+.desktop .group-4 {
+  position: absolute;
+  top: 686px;
+  left: 713px;
+  width: 598px;
+  height: 368px;
+}
+
+.desktop .group-5 {
+  position: absolute;
+  top: 295px;
+  left: 367px;
+  width: 216px;
+  height: 23px;
+  display: flex;
+}
+
+.desktop .text-wrapper-13 {
+  width: 214px;
+  height: 23px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.7px;
+  white-space: nowrap;
+}
+
+.desktop .group-6 {
+  position: absolute;
+  top: 169px;
+  left: 360px;
+  width: 154px;
+  height: 122px;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  top: 8px;
+  left: 7px;
+  width: 147px;
+  height: 114px;
+  border-radius: 20px 0px 0px 0px;
+  background: linear-gradient(
+    318deg,
+    rgba(54, 136, 34, 0.58) 0%,
+    rgba(168, 233, 16, 0.58) 100%
+  );
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 147px;
+  height: 114px;
+  border-radius: 20px 0px 0px 0px;
+  background: linear-gradient(
+    318deg,
+    rgba(54, 136, 34, 1) 0%,
+    rgba(168, 233, 16, 1) 100%
+  );
+}
+
+
+
+.desktop .phantom-dynamic {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  width: 297px;
+  height: 344px;
+  object-fit: cover;
+}
+
+.desktop .mercurial-vapor {
+  position: absolute;
+  top: 0;
+  left: 273px;
+  width: 325px;
+  height: 368px;
+  object-fit: cover;
+}
+
+.desktop .phantom-gt-elite {
+  position: absolute;
+  top: 82px;
+  left: 384px;
+  width: 994px;
+  height: 732px;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  top: 110px;
+  left: 488px;
+  width: 8px;
+  height: 8px;
+  background-color: #a8e910;
+  transform: rotate(-45deg);
+}
